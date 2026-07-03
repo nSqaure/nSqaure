@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Youssef Nini | Portfolio</title>
+    <meta name="description" content="Portfolio of Youssef Nini - Aspiring Cybersecurity Professional & Developer">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-bracket">[</span>YN<span class="logo-bracket">]</span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#certificates" class="nav-link">Certificates</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <canvas id="matrix"></canvas>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <p class="hero-greeting">Hello, World! I'm</p>
+                <h1 class="hero-name">Youssef Nini</h1>
+                <div class="hero-typewriter">
+                    <span id="typewriter"></span><span class="cursor">|</span>
+                </div>
+                <p class="hero-description">
+                    Student at <span class="highlight">1337 Khouribga</span> (42 Network) building a foundation in
+                    software engineering and offensive security.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View Projects</a>
+                    <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="image-frame">
+                    <img src="my_picture.jpg" alt="Youssef Nini" class="profile-img">
+                    <div class="image-glow"></div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <span>Scroll Down</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <span class="section-tag">01. About</span>
+                <h2 class="section-title">Who Am I?</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-text scroll-reveal">
+                    <p>
+                        I'm a passionate student at <strong>1337 Khouribga</strong>, part of the renowned 
+                        <span class="highlight">42 Network</span>. My journey revolves around mastering low-level 
+                        programming and exploring the ever-evolving landscape of cybersecurity.
+                    </p>
+                    <p>
+                        With hands-on experience in C and C++, I've built systems from scratch — from Unix shells 
+                        to 3D rendering engines. My curiosity drives me toward offensive security, where I apply 
+                        my programming knowledge to understand and secure systems.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-number">42</span>
+                            <span class="stat-label">Network School</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">5+</span>
+                            <span class="stat-label">Languages</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">2</span>
+                            <span class="stat-label">Certificates</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image scroll-reveal">
+                    <div class="code-window">
+                        <div class="window-header">
+                            <div class="window-dot red"></div>
+                            <div class="window-dot yellow"></div>
+                            <div class="window-dot green"></div>
+                            <span class="window-title">about.yml</span>
+                        </div>
+                        <div class="window-body">
+                            <pre><code><span class="code-key">name:</span> <span class="code-str">"Youssef Nini"</span>
+<span class="code-key">school:</span> <span class="code-str">"1337 Khouribga"</span>
+<span class="code-key">network:</span> <span class="code-str">"42"</span>
+<span class="code-key">focus:</span>
+  - <span class="code-str">"Cybersecurity"</span>
+  - <span class="code-str">"Low-level Programming"</span>
+<span class="code-key">interests:</span>
+  - <span class="code-str">"Penetration Testing"</span>
+  - <span class="code-str">"Binary Exploitation"</span>
+  - <span class="code-str">"System Design"</span>
+<span class="code-key">status:</span> <span class="code-str">"Learning & Building"</span></code></pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills section" id="skills">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <span class="section-tag">02. Skills</span>
+                <h2 class="section-title">Tech Stack & Expertise</h2>
+            </div>
+            <div class="skills-grid">
+                <!-- Programming Languages -->
+                <div class="skills-card scroll-reveal">
+                    <div class="skills-card-header">
+                        <i class="fas fa-code"></i>
+                        <h3>Programming Languages</h3>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name"><i class="fab fa-cuttlefish"></i> C</span>
+                            <span class="skill-percent">85%</span>
+                        </div>
+                        <div class="skill-bar"><div class="skill-progress" data-width="85"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name"><i class="fas fa-copyright"></i> C++</span>
+                            <span class="skill-percent">80%</span>
+                        </div>
+                        <div class="skill-bar"><div class="skill-progress" data-width="80"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name"><i class="fab fa-python"></i> Python</span>
+                            <span class="skill-percent">75%</span>
+                        </div>
+                        <div class="skill-bar"><div class="skill-progress" data-width="75"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name"><i class="fab fa-html5"></i> HTML</span>
+                            <span class="skill-percent">70%</span>
+                        </div>
+                        <div class="skill-bar"><div class="skill-progress" data-width="70"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name"><i class="fab fa-css3-alt"></i> CSS</span>
+                            <span class="skill-percent">70%</span>
+                        </div>
+                        <div class="skill-bar"><div class="skill-progress" data-width="70"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name"><i class="fab fa-js"></i> JavaScript</span>
+                            <span class="skill-percent">65%</span>
+                        </div>
+                        <div class="skill-bar"><div class="skill-progress" data-width="65"></div></div>
+                    </div>
+                </div>
+
+                <!-- Cybersecurity -->
+                <div class="skills-card scroll-reveal">
+                    <div class="skills-card-header">
+                        <i class="fas fa-shield-halved"></i>
+                        <h3>Cybersecurity</h3>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name"><i class="fas fa-user-secret"></i> Jr Penetration Tester</span>
+                            <span class="skill-percent">Intermediate</span>
+                        </div>
+                        <div class="skill-bar"><div class="skill-progress" data-width="70"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name"><i class="fas fa-bug"></i> Binary Exploitation</span>
+                            <span class="skill-percent">Beginner</span>
+                        </div>
+                        <div class="skill-bar"><div class="skill-progress" data-width="35"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name"><i class="fas fa-spider"></i> Web Exploitation</span>
+                            <span class="skill-percent">Beginner</span>
+                        </div>
+                        <div class="skill-bar"><div class="skill-progress" data-width="35"></div></div>
+                    </div>
+                    <div class="cyber-badges">
+                        <span class="badge"><i class="fas fa-terminal"></i> Linux</span>
+                        <span class="badge"><i class="fas fa-network-wired"></i> Networking</span>
+                        <span class="badge"><i class="fas fa-lock"></i> Cryptography</span>
+                        <span class="badge"><i class="fas fa-magnifying-glass"></i> OSINT</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificates Section -->
+    <section class="certificates section" id="certificates">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <span class="section-tag">03. Certificates</span>
+                <h2 class="section-title">Credentials</h2>
+            </div>
+            <div class="certificates-grid">
+                <a href="https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-EZEZPLYW85.pdf" 
+                   target="_blank" rel="noopener noreferrer" class="certificate-card scroll-reveal">
+                    <div class="certificate-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <div class="certificate-content">
+                        <h3>Jr Penetration Tester</h3>
+                        <p class="certificate-issuer"><i class="fas fa-building"></i> TryHackMe</p>
+                        <p class="certificate-desc">Comprehensive penetration testing path covering network 
+                        security, web exploitation, and privilege escalation techniques.</p>
+                        <span class="certificate-link">View Certificate <i class="fas fa-arrow-up-right-from-square"></i></span>
+                    </div>
+                </a>
+                <a href="https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-FH3N88FJ36.pdf" 
+                   target="_blank" rel="noopener noreferrer" class="certificate-card scroll-reveal">
+                    <div class="certificate-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <div class="certificate-content">
+                        <h3>Cyber Security 101</h3>
+                        <p class="certificate-issuer"><i class="fas fa-building"></i> TryHackMe</p>
+                        <p class="certificate-desc">Fundamental cybersecurity concepts including threat 
+                        landscape, defensive strategies, and security best practices.</p>
+                        <span class="certificate-link">View Certificate <i class="fas fa-arrow-up-right-from-square"></i></span>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects section" id="projects">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <span class="section-tag">04. Projects</span>
+                <h2 class="section-title">Featured Work</h2>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card scroll-reveal">
+                    <div class="project-header">
+                        <div class="project-folder">
+                            <i class="fas fa-folder-open"></i>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Youssef-Nini/minishell" target="_blank" 
+                               rel="noopener noreferrer" aria-label="GitHub">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <h3 class="project-title">Minishell</h3>
+                    <p class="project-desc">A custom Unix shell implementation in C. Built from scratch with 
+                    process management, piping, redirections, environment variables, and built-in commands.</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">C</span>
+                        <span class="tech-tag">Unix</span>
+                        <span class="tech-tag">Process Management</span>
+                        <span class="tech-tag">POSIX</span>
+                    </div>
+                </div>
+
+                <div class="project-card scroll-reveal">
+                    <div class="project-header">
+                        <div class="project-folder">
+                            <i class="fas fa-folder-open"></i>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Youssef-Nini/cube3D" target="_blank" 
+                               rel="noopener noreferrer" aria-label="GitHub">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <h3 class="project-title">Cube3D</h3>
+                    <p class="project-desc">A 3D raycasting engine inspired by Wolfenstein 3D. Built in C using 
+                    the MiniLibX graphics library. Features textured walls, player movement, and collision detection.</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">C</span>
+                        <span class="tech-tag">MiniLibX</span>
+                        <span class="tech-tag">Raycasting</span>
+                        <span class="tech-tag">Graphics</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section" id="contact">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <span class="section-tag">05. Contact</span>
+                <h2 class="section-title">Let's Connect</h2>
+            </div>
+            <div class="contact-content scroll-reveal">
+                <p class="contact-text">
+                    I'm always open to discussing new projects, security research, or opportunities to collaborate. 
+                    Whether you have a question or just want to say hi, feel free to reach out.
+                </p>
+                <div class="contact-links">
+                    <a href="https://github.com/Youssef-Nini" target="_blank" rel="noopener noreferrer" 
+                       class="contact-card">
+                        <i class="fab fa-github"></i>
+                        <span>GitHub</span>
+                    </a>
+                </div>
+                <div class="contact-cta">
+                    <a href="https://github.com/Youssef-Nini" target="_blank" rel="noopener noreferrer" 
+                       class="btn btn-primary btn-large">
+                        <i class="fab fa-github"></i> View My GitHub
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p class="footer-text">
+                    Built with <i class="fas fa-code"></i> by <span class="highlight">Youssef Nini</span>
+                </p>
+                <p class="footer-copy">&copy; 2025 All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
